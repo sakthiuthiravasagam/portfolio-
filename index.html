@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f3e8ff; /* light purple */
+    margin: 0;
+    text-align: center;
+}
+nav {
+    background: #e0bbff;
+    padding: 15px;
+}
+.menu-btn {
+    position: absolute;
+    right: 20px;
+    top: 45px;
+    font-size: 25px;
+    cursor: pointer;
+    color: #5a3e85;
+}
+
+/* HIDDEN CHECKBOX */
+#menu-toggle {
+    display: none;
+}
+
+/* SIDE MENU */
+.side-menu {
+    position: fixed;
+    top: 0;
+    right: -250px;
+    width: 250px;
+    height: 100%;
+    background: #f8edff;
+    padding-top: 60px;
+    transition: 0.4s;
+}
+
+/* OPEN MENU */
+#menu-toggle:checked ~ .side-menu {
+    right: 0;
+}
+
+/* MENU LINKS */
+.side-menu a {
+    display: block;
+    padding: 15px;
+    text-decoration: none;
+    color: #5a3e85;
+    font-size: 18px;
+}
+
+.side-menu a:hover {
+    background: #e0bbff;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    font-size: 25px;
+    cursor: pointer;
+}
+.welcome {
+    margin-top: 120px;
+}
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+.welcome h1 {
+    color: #6a4c93;
+    font-size: 40px;
+    animation: fadeSlide 1s ease-in-out;
+}
+.welcome p {
+    font-size: 18px;
+    color: #555;
+    margin-top: 10px;
+    animation: fadeSlide 1.5s ease-in-out;
+}
+img {
+    width: 200px;
+    border-radius: 50%;
+    margin-top: 20px;
+    animation: zoomIn 1.5s ease-in-out;
+}
+</style>
+
+</head>
+
+<body>
+<input type="checkbox" id="menu-toggle">
+<nav>
+    <label for="menu-toggle" class="menu-btn">☰</label>
+</nav>
+<div class="side-menu">
+    <label for="menu-toggle" class="close-btn">✖</label>
+    <a href="about.html">About</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</div>
+<div class="welcome">
+    <h1>My Portfolio</h1>
+    <p>Welcome to my portfolio website!</p>
+</div>
+
+</body>
+</html>

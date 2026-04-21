@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Projects</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f3e8ff;
+    margin: 0;
+}
+
+/* HIDE CHECKBOX */
+#menu-toggle {
+    display: none;
+}
+
+/* MENU BUTTON */
+.menu-btn {
+    font-size: 28px;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    color: #5a3e85;
+}
+
+/* SIDE NAV */
+.side-nav {
+    position: fixed;
+    top: 0;
+    right: -260px;
+    width: 260px;
+    height: 100%;
+    background: #f8edff;
+    padding-top: 60px;
+    transition: 0.4s ease;
+}
+
+/* OPEN MENU */
+#menu-toggle:checked ~ .side-nav {
+    right: 0;
+}
+
+/* MENU LINKS */
+.side-nav a {
+    display: block;
+    padding: 15px;
+    text-decoration: none;
+    color: #5a3e85;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.side-nav a:hover {
+    background: #d1a3ff;
+    padding-left: 25px;
+}
+
+/* ACTIVE PAGE */
+.side-nav a.active {
+    background: #d1a3ff;
+    font-weight: bold;
+}
+
+/* CLOSE BUTTON */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    color: #5a3e85;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CONTENT */
+.container {
+    margin-top: 120px;
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+}
+
+/* HEADING */
+h1 {
+    color: #6a0dad;
+    margin-bottom: 30px;
+}
+
+/* PROJECT CARD */
+.project-card {
+    background: white;
+    width: 65%;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: scale(1.04);
+}
+
+/* TITLE */
+.project-title {
+    font-size: 22px;
+    color: #5a3e85;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* DESCRIPTION */
+.project-desc {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.6;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- MENU -->
+<input type="checkbox" id="menu-toggle">
+<label for="menu-toggle" class="menu-btn">☰</label>
+
+<div class="side-nav">
+    <label for="menu-toggle" class="close-btn">×</label>
+
+    <a href="index.html"> Home</a>
+    <a href="about.html"> About</a>
+    <a href="education.html"> Education</a>
+    <a href="skills.html"> Skills</a>
+    <a href="projects.html" class="active"> Projects</a>
+    <a href="contact.html"> Contact</a>
+</div>
+
+<!-- PROJECT CONTENT -->
+<div class="container">
+    <h1>My Projects </h1>
+
+    <div class="project-card">
+        <div class="project-title">HR Analaytics Dashboard
+</div>
+        <div class="project-desc">
+           Created an interactive HR dashboard using Excel with charts and pivot tables.
+It highlights trends in employee data to support analysis and insights.  
+    </div>
+</div>
+    <div class="project-card">
+        <div class="project-title">Healthcare Dashboard </div>
+        <div class="project-desc">
+Created an interactive Healthcare Analysis using PowerBI with charts.It includes easy charts and filers so users can quickly see which workouts are most effective, how different 
+diets compare,and how factors like age,gender and BMI influence health patterns.
+           
+        </div>
+    </div>
+
+    <div class="project-card">
+        <div class="project-title">Criminal Photo Matching Application</div>
+        <div class="project-desc">
+          Developed a web-based Criminal Photo Matching App to maintain and search criminal records efficiently.Implemented frontend using HTML,CSS, and JavaScript, with PHP for backend processing and MySQLfor database management.
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

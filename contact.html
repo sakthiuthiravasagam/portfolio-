@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f3e8ff;
+    margin: 0;
+}
+
+/* HIDE CHECKBOX */
+#menu-toggle {
+    display: none;
+}
+
+/* MENU BUTTON */
+.menu-btn {
+    font-size: 28px;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    color: #5a3e85;
+}
+
+/* SIDE NAV */
+.side-nav {
+    position: fixed;
+    top: 0;
+    right: -260px;
+    width: 260px;
+    height: 100%;
+    background: #f8edff;
+    padding-top: 60px;
+    transition: 0.4s ease;
+}
+
+/* OPEN MENU */
+#menu-toggle:checked ~ .side-nav {
+    right: 0;
+}
+
+/* MENU LINKS */
+.side-nav a {
+    display: block;
+    padding: 15px;
+    text-decoration: none;
+    color: #5a3e85;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.side-nav a:hover {
+    background: #d1a3ff;
+    padding-left: 25px;
+}
+
+/* ACTIVE PAGE */
+.side-nav a.active {
+    background: #d1a3ff;
+    font-weight: bold;
+}
+
+/* CLOSE BUTTON */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    color: #5a3e85;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CONTENT */
+.container {
+    margin-top: 120px;
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+}
+
+/* HEADING */
+h1 {
+    color: #6a0dad;
+    margin-bottom: 30px;
+}
+
+/* CONTACT BOX */
+.contact-box {
+    background: white;
+    width: 50%;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+/* DETAILS */
+.info p {
+    font-size: 18px;
+    color: #444;
+    margin: 15px 0;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- MENU -->
+<input type="checkbox" id="menu-toggle">
+<label for="menu-toggle" class="menu-btn">☰</label>
+
+<div class="side-nav">
+    <label for="menu-toggle" class="close-btn">×</label>
+
+    <a href="index.html"> Home</a>
+    <a href="about.html"> About</a>
+    <a href="education.html"> Education</a>
+    <a href="skills.html"> Skills</a>
+    <a href="projects.html"> Projects</a>
+    <a href="contact.html" class="active"> Contact</a>
+</div>
+
+<!-- CONTACT CONTENT -->
+<div class="container">
+    <h1>Contact Me </h1>
+
+    <div class="contact-box">
+        <div class="info">
+            <p>Name: U.Sakthi</p>
+            <p>Email: sakthiuthiravasagam@gmail.com</p>
+            <p>Phone: +91 80984 44229</p>
+            <p>Location: Erode,TamilNadu</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

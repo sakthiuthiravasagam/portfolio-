@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About</title>
+
+<style>
+body {
+    font-family: "Times New Roman", Times, serif;
+    background: #f3e8ff;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* HIDE CHECKBOX */
+#menu-toggle {
+    display: none;
+}
+
+/* MENU BUTTON */
+.menu-btn {
+    font-size: 25px;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    color: #5a3e85;
+}
+
+/* SIDE NAVIGATION */
+.side-nav {
+    position: fixed;
+    top: 0;
+    right: -250px;
+    width: 250px;
+    height: 100%;
+    background: #f8edff;
+    padding-top: 60px;
+    transition: 0.4s;
+}
+
+#menu-toggle:checked ~ .side-nav {
+    right: 0;
+}
+
+.side-nav a {
+    display: block;
+    padding: 15px;
+    text-decoration: none;
+    color: #5a3e85;
+    font-size: 18px;
+}
+
+.side-nav a:hover {
+    background: #d1a3ff;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    color: #5a3e85;
+}
+
+/* CONTENT CONTAINER */
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 120px;
+    gap: 50px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* IMAGE ANIMATION */
+.container img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    animation: zoomIn 1.5s ease-in-out;
+}
+
+/* TEXT ANIMATION */
+.text {
+    max-width: 500px;
+    animation: slideUp 1.5s ease-in-out;
+}
+
+/* HEADINGS */
+h1 {
+    color: #6a0dad;
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* PARAGRAPH */
+p {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.5;
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.5); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+</style>
+</head>
+
+<body>
+
+<input type="checkbox" id="menu-toggle">
+<label for="menu-toggle" class="menu-btn">☰</label>
+
+<div class="side-nav">
+    <label for="menu-toggle" class="close-btn">×</label>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<h1 style="text-align:center; margin-top:100px;">About Me</h1>
+
+<div class="container">
+    <img src="sakthi.jpeg" alt="My Photo">
+
+    <div class="text">
+        <p>
+            Hi, I’m Sakthi, aspiring to pursue an MBA in Information Technology & System Management.
+            I have knowledge in data analytics and HTML/CSS, and I enjoy creating user-friendly and visually appealing designs.
+            I also love dancing, music, baking, and creative work.
+            I have participated in the Supreme Talent Hunt and a national-level drawing competition, and I was part of the All India Book of Records.
+            I was elected as the Joint Secretary of the Digi Connect Club.
+            My goal is to become a skilled professional and create impactful digital solutions.
+        </p>
+    </div>
+</div>
+
+</body>
+</html>

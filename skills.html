@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Skills</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f3e8ff;
+    margin: 0;
+}
+
+/* HIDE CHECKBOX */
+#menu-toggle {
+    display: none;
+}
+
+/* MENU BUTTON */
+.menu-btn {
+    font-size: 28px;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    color: #5a3e85;
+}
+
+/* SIDE NAV */
+.side-nav {
+    position: fixed;
+    top: 0;
+    right: -260px;
+    width: 260px;
+    height: 100%;
+    background: #f8edff;
+    padding-top: 60px;
+    transition: 0.4s ease;
+}
+
+/* OPEN MENU */
+#menu-toggle:checked ~ .side-nav {
+    right: 0;
+}
+
+/* MENU LINKS */
+.side-nav a {
+    display: block;
+    padding: 15px;
+    text-decoration: none;
+    color: #5a3e85;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.side-nav a:hover {
+    background: #d1a3ff;
+    padding-left: 25px;
+}
+
+/* CLOSE BUTTON */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    color: #5a3e85;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CONTENT */
+.container {
+    margin-top: 120px;
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+}
+
+/* HEADING */
+h1 {
+    color: #6a0dad;
+    margin-bottom: 30px;
+}
+
+/* SKILL CARD */
+.skill-card {
+    background: white;
+    width: 60%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+/* SKILL TITLE */
+.skill-title {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #5a3e85;
+}
+
+/* PROGRESS BAR */
+.progress {
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 12px;
+    background: linear-gradient(to right, #a855f7, #6a0dad);
+    width: 0;
+    animation: load 2s forwards;
+}
+
+/* ANIMATION WIDTHS */
+.html { width: 90%; }
+.css { width: 85%; }
+.js { width: 75%; }
+.python { width: 80%; }
+.sql { width: 70%; }
+
+/* LOAD ANIMATION */
+@keyframes load {
+    from { width: 0; }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- MENU -->
+<input type="checkbox" id="menu-toggle">
+<label for="menu-toggle" class="menu-btn">☰</label>
+
+<div class="side-nav">
+    <label for="menu-toggle" class="close-btn">×</label>
+
+    <a href="index.html"> Home</a>
+    <a href="about.html"> About</a>
+    <a href="education.html"> Education</a>
+    <a href="skills.html"> Skills</a>
+    <a href="projects.html"> Projects</a>
+    <a href="contact.html"> Contact</a>
+</div>
+
+<div class="container">
+    <h1>My Skills</h1>
+
+    <div class="skill-card">
+        <div class="skill-title">HTML</div>
+        
+        </div>
+    </div>
+
+    <div class="skill-card">
+        <div class="skill-title">CSS</div>
+    
+        </div>
+    </div>
+
+    <div class="skill-card">
+        <div class="skill-title">Microsoft Excel </div>
+             
+    </div>
+
+    <div class="skill-card">
+        <div class="skill-title">Microsoft PowerBI</div>
+            </div>
+
+<div class="skill-card">
+        <div class="skill-title">Tableau</div>
+            </div>
+
+<div class="skill-card">
+        <div class="skill-title">Canva</div>
+            </div>
+
+    <div class="skill-card">
+        <div class="skill-title">MySQL</div>
+               </div>
+    </div>
+
+</div>
+
+</body>
+</html>
